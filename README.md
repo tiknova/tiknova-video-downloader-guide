@@ -1,6 +1,6 @@
 # tiktok video downloader guide by TikNova
 
-![TikNova logo](logo.png)
+![TikNova logo](TikNova-LinkedIn-Logo.png)
 
 This guide explains how to save a public TikTok post for personal reference, choose the right file format, and keep the original creator in mind. It is written for people who want a clear process without installing extra software or creating another account.
 
